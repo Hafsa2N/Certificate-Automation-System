@@ -4,7 +4,6 @@ A Python-based automation system that automatically generates certificates for p
 This tool eliminates the need for manually creating certificates one by one and allows organizers to generate hundreds of certificates instantly and efficiently.
 
 **🚀 Key Features**
-
 ✔ Automated certificate generation
 ✔ Reads participant data from CSV files
 ✔ Generates personalized certificates
